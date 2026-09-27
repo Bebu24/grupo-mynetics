@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+:root {
+  --blue: #4264b0;
+  --blue-deep: #2d4a8e;
+  --navy: #0f1c3a;
+  --signal: #b8402f;
+  --sky: #8fb6ff;
+  --mist: #f3f6fb;
+  --line: #dfe5f0;
+  --ink: #111a2e;
+  --ink-soft: #4b5670;
+}
+
+@theme inline {
+  --color-blue: var(--blue);
+  --color-blue-deep: var(--blue-deep);
+  --color-navy: var(--navy);
+  --color-signal: var(--signal);
+  --color-sky: var(--sky);
+  --color-mist: var(--mist);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --font-sans: var(--font-plex), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-sora), var(--font-plex), ui-sans-serif, system-ui, sans-serif;
+  --shadow-card: 0 1px 2px rgb(17 26 46 / 0.04), 0 12px 32px -20px rgb(17 26 46 / 0.25);
+  --shadow-lift: 0 24px 60px -24px rgb(15 28 58 / 0.35);
+  --shadow-header: 0 1px 0 var(--line), 0 10px 30px -20px rgb(15 28 58 / 0.3);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 104px;
+  }
+
+  body {
+    background: #fff;
+    color: var(--ink);
+  }
+
+  ::selection {
+    background: var(--blue);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 3px;
+  }
+
+  .on-dark :focus-visible,
+  .on-blue :focus-visible {
+    outline-color: #fff;
+  }
+}
+
+@layer components {
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .rise {
+    animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: var(--delay, 0s);
+  }
+
+  .unveil {
+    animation: unveil 1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: var(--delay, 0s);
+  }
+
+  .wave {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: wave 4.8s ease-out infinite;
+  }
+
+  .fiber-line {
+    fill: none;
+    stroke: rgb(255 255 255 / 0.22);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+  }
+
+  .fiber-pulse {
+    fill: none;
+    stroke: var(--sky);
+    stroke-width: 3.5;
+    stroke-linecap: round;
+    stroke-dasharray: 10 190;
+    stroke-dashoffset: 10;
+    animation: fiber-flow 2.4s linear infinite;
+    filter: drop-shadow(0 0 6px rgb(143 182 255 / 0.8));
+  }
+
+  .fiber-box {
+    fill: rgb(255 255 255 / 0.06);
+    stroke: rgb(255 255 255 / 0.3);
+    stroke-width: 1.5;
+  }
+
+  .fiber-box-label {
+    fill: #fff;
+    font-family: var(--font-sora), sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .fiber-label {
+    fill: rgb(255 255 255 / 0.6);
+    font-family: var(--font-sora), sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .fiber-splitter {
+    fill: var(--navy);
+    stroke: var(--sky);
+    stroke-width: 2.5;
+  }
+
+  .fiber-end {
+    fill: var(--navy);
+    stroke: #fff;
+    stroke-width: 2.5;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rise,
+    .unveil,
+    .wave {
+      animation: none;
+    }
+
+    .fiber-pulse {
+      display: none;
+    }
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes unveil {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes wave {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes fiber-flow {
+  from {
+    stroke-dashoffset: 10;
+  }
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+
+.lenis [data-lenis-prevent],
+.lenis [data-lenis-prevent-wheel],
+.lenis [data-lenis-prevent-touch],
+.lenis [data-lenis-prevent-vertical],
+.lenis [data-lenis-prevent-horizontal] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+.lenis.lenis-autoToggle {
+  transition-property: overflow;
+  transition-duration: 1ms;
+  transition-behavior: allow-discrete;
+}
