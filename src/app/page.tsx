@@ -22,7 +22,6 @@ export default function Home() {
       <main id="contenido">
         <Hero />
         <StatsBand />
-        <About />
         <ServicesOverview />
         {services.map((service) =>
           service.variant === "fiber" ? (
@@ -31,6 +30,7 @@ export default function Home() {
             <ServiceSection key={service.slug} service={service} tone={toneOf(service.slug)} />
           ),
         )}
+        <About />
         <Contact />
       </main>
       <SiteFooter />

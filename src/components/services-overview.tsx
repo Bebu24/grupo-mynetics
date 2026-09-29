@@ -31,9 +31,8 @@ export function ServicesOverview() {
                 </div>
                 <div className="flex flex-1 flex-col p-6">
                   <h3 className="font-display text-xl font-semibold tracking-[-0.01em]">{category.name}</h3>
-                  <p className="mt-2 flex-1 text-[16px] leading-relaxed text-ink-soft">{category.description}</p>
-                  <span className="mt-5 text-[15px] font-semibold text-blue underline decoration-blue/30 underline-offset-4 transition-colors group-hover:decoration-blue">
-                    Ver servicio
+                  <span className="mt-auto pt-5 text-[15px] font-semibold text-blue underline decoration-blue/30 underline-offset-4 transition-colors group-hover:decoration-blue">
+                    Ver Servicio
                   </span>
                 </div>
               </a>

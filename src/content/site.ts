@@ -11,8 +11,8 @@ export const site = {
 export const mailto = `mailto:${site.email}`;
 
 export const stats = [
-  { value: "+20", label: "años de experiencia en servicios en sitio" },
-  { value: "+15", label: "años en instalaciones electromecánicas" },
-  { value: "+120", label: "subestaciones instaladas, de 15 kVA a 1000 kVA" },
-  { value: "+150", label: "proyectos de ingeniería realizados" },
+  { value: 20, prefix: "+", label: "años de experiencia en servicios en sitio" },
+  { value: 15, prefix: "+", label: "años en instalaciones electromecánicas" },
+  { value: 120, prefix: "+", label: "subestaciones instaladas" },
+  { value: 150, prefix: "+", label: "proyectos de ingeniería realizados" },
 ];

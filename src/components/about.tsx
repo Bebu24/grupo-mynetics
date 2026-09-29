@@ -8,7 +8,7 @@ export function About() {
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <h2 id="nosotros-titulo" className="font-display text-4xl font-semibold tracking-[-0.03em] md:text-5xl">
-              ¿Quiénes somos?
+              ¿Quiénes Somos?
             </h2>
             <p className="mt-6 text-xl leading-relaxed md:text-2xl md:leading-relaxed">{intro}</p>
           </div>

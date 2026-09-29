@@ -78,7 +78,7 @@ export type Service = {
 
 const data: Omit<Service, "slug">[] = [
   {
-    name: "Dictamen de torre",
+    name: "Dictamen de Torre",
     category: "telecom",
     groups: [
       {
@@ -107,10 +107,8 @@ const data: Omit<Service, "slug">[] = [
     ],
   },
   {
-    name: "Instalación de torres y sitios celulares",
+    name: "Instalación de Torres y Sitios Celulares",
     category: "telecom",
-    intro:
-      "Instalación y mantenimiento preventivo y correctivo para torres de telecomunicaciones y sitios celulares de operadores, con cobertura geográfica nacional.",
     groups: [],
     photos: [
       { src: gruaMonopolo, alt: "Grúa en la parte alta de un monopolo con antenas" },
@@ -122,15 +120,15 @@ const data: Omit<Service, "slug">[] = [
     ],
   },
   {
-    name: "Servicios especializados en radio bases",
+    name: "Servicios Especializados en Radio Bases",
     category: "telecom",
     groups: [
       {
-        title: "Mantenimiento de torre",
+        title: "Mantenimiento de Torre",
         items: ["Pintura general", "Cambio de tornillería", "Torque de tornillería", "Refuerzo estructural", "Inventarios de antenas"],
       },
       {
-        title: "Reparación y adecuación de sistema de tierras",
+        title: "Reparación y Adecuación de Sistema de Tierras",
         items: [
           "Estudio de resistividad",
           "Revisión de soldaduras, estado general de electrodos y pararrayos, con reporte gráfico y fotográfico",
@@ -147,7 +145,7 @@ const data: Omit<Service, "slug">[] = [
     ],
   },
   {
-    name: "Radiofrecuencia y cambio de antenas en radio bases",
+    name: "Radiofrecuencia y Cambio de Antenas en Radio Bases",
     category: "telecom",
     groups: [],
     photos: [
@@ -166,11 +164,9 @@ const data: Omit<Service, "slug">[] = [
     ],
   },
   {
-    name: "Fibra óptica",
+    name: "Fibra Óptica",
     category: "telecom",
     variant: "fiber",
-    intro:
-      "Redes, productos y servicios de banda ancha, integración de servicios de voz, datos y video, e internet de alta capacidad por medios alámbricos e inalámbricos.",
     groups: [
       {
         items: [
@@ -187,29 +183,26 @@ const data: Omit<Service, "slug">[] = [
     photos: [],
   },
   {
-    name: "Electromecánica y subestaciones",
+    name: "Electromecánica y Subestaciones",
     category: "electro",
     intro:
       "Diseño de instalaciones eléctricas, sistemas de distribución aéreos y subterráneos en media y baja tensión y sistemas de tierras; diseño e instalación de subestaciones eléctricas hasta 1000 kVA. Para el sector industrial hacemos ampliaciones de carga y reubicación de equipos y máquinas con sus alimentadores.",
     groups: [
       {
-        title: "Mantenimiento a sistemas eléctricos y subestaciones",
+        title: "Mantenimiento a Sistemas Eléctricos y Subestaciones",
         items: [
-          "Más de 15 años de experiencia en instalaciones electromecánicas, ampliaciones de áreas, aumentos de carga y reubicación de equipos y máquinas con sus alimentadores",
-          "Más de 120 subestaciones instaladas tipo poste, pedestal y azotea, de 15 kVA a 1000 kVA, en toda la República Mexicana",
-          "Más de 150 proyectos de ingeniería realizados",
           "Plantas de emergencia",
           "Administración de proyectos que ofrece ahorro en tiempo y dinero, asegurando la funcionalidad y calidad del proyecto",
         ],
       },
       {
-        title: "Aire acondicionado",
+        title: "Aire Acondicionado",
         items: [
           "Ingeniería, suministro, instalación y mantenimiento o reparación de sistemas de aire acondicionado en radio bases, residencias e industria",
         ],
       },
       {
-        title: "Capacitación de nuestro personal",
+        title: "Capacitación de Nuestro Personal",
         items: [
           "Entendiendo la norma: curso taller para aspirantes a diseñadores y verificadores eléctricos, impartido por el CIMENL",
           "Elaboración de proyectos de líneas y redes eléctricas, impartido por CFE",
@@ -243,9 +236,8 @@ const data: Omit<Service, "slug">[] = [
     ],
   },
   {
-    name: "Mantenimiento de obra civil",
+    name: "Mantenimiento de Obra Civil Menor y Mayor",
     category: "civil",
-    intro: "Obra civil menor y mayor en sitios.",
     groups: [
       {
         items: [
@@ -273,7 +265,6 @@ export const services: Service[] = data.map((service) => ({ ...service, slug: sl
 export type Category = {
   id: CategoryId;
   name: string;
-  description: string;
   target: string;
   photo: Photo;
 };
@@ -281,30 +272,26 @@ export type Category = {
 export const categories: Category[] = [
   {
     id: "telecom",
-    name: "Telecomunicaciones a sitios",
-    description: "Dictamen de torre, instalación de torres, radio bases, radiofrecuencia, cambio de antenas y fibra óptica.",
-    target: slugify("Dictamen de torre"),
+    name: "Telecomunicaciones a Sitios",
+    target: slugify("Dictamen de Torre"),
     photo: { src: gruaMonopolo, alt: "" },
   },
   {
     id: "electro",
     name: "Electromecánica",
-    description: "Instalaciones eléctricas, subestaciones hasta 1000 kVA, plantas de emergencia y aire acondicionado.",
-    target: slugify("Electromecánica y subestaciones"),
+    target: slugify("Electromecánica y Subestaciones"),
     photo: { src: transformadorPoste, alt: "" },
   },
   {
     id: "civil",
-    name: "Obra civil",
-    description: "Obra civil menor y mayor: portones, pintura, impermeabilización, limpieza de predios y malla ciclónica.",
-    target: slugify("Mantenimiento de obra civil"),
+    name: "Obra Civil",
+    target: slugify("Mantenimiento de Obra Civil Menor y Mayor"),
     photo: { src: porton, alt: "" },
   },
   {
     id: "mantenimiento",
-    name: "Mantenimiento básico",
-    description: "Mantenimiento preventivo y correctivo, con personal especializado para la atención de contingencias.",
-    target: slugify("Servicios especializados en radio bases"),
+    name: "Mantenimiento Básico",
+    target: slugify("Servicios Especializados en Radio Bases"),
     photo: { src: torqueBasePoste, alt: "" },
   },
 ];

@@ -1,6 +1,5 @@
-import { CategoryTag } from "@/components/category-tag";
 import { PhotoCarousel } from "@/components/photo-carousel";
-import { categoryName, type Service } from "@/content/services";
+import type { Service } from "@/content/services";
 
 type ServiceSectionProps = {
   service: Service;
@@ -16,8 +15,7 @@ export function ServiceSection({ service, tone }: ServiceSectionProps) {
       <div className="mx-auto max-w-[1760px] px-5 py-20 md:px-10 md:py-24 lg:px-16">
         <div className={`grid gap-10 ${hasGroups ? "lg:grid-cols-12 lg:gap-16" : ""}`}>
           <div className={hasGroups ? "lg:col-span-5" : "max-w-3xl"}>
-            <CategoryTag>{categoryName(service.category)}</CategoryTag>
-            <h2 id={titleId} className="mt-5 font-display text-[2rem] font-semibold leading-[1.08] tracking-[-0.03em] md:text-5xl">
+            <h2 id={titleId} className="font-display text-[2rem] font-semibold leading-[1.08] tracking-[-0.03em] md:text-5xl">
               {service.name}
             </h2>
             {service.intro && <p className="mt-5 text-lg leading-relaxed text-ink-soft">{service.intro}</p>}

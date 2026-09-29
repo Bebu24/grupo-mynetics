@@ -3,15 +3,11 @@ export const intro =
 
 export const pillars = [
   {
-    title: "Servicios en sitio",
-    text: "Nuestra área de servicios en sitio brinda cobertura geográfica nacional y más de 20 años de experiencia en instalación y mantenimiento preventivo y correctivo para torres de telecomunicaciones y sitios celulares de operadores, así como sistemas de aire acondicionado en radio bases, residencias e industria.",
+    title: "Soporte y Mantenimiento",
+    text: "Proporcionamos servicios de soporte y mantenimiento a los proveedores de servicios más importantes en México, con personal especializado para la atención de contingencias.",
   },
   {
-    title: "Soporte y mantenimiento",
-    text: "Proporcionamos servicios de soporte y mantenimiento a los proveedores de servicios más importantes en México. Nuestra división de servicios ofrece ingeniería, suministro, instalación y mantenimiento o reparación de sistemas eléctricos y de aire acondicionado, con personal especializado para la atención de contingencias.",
-  },
-  {
-    title: "Especialistas en telecomunicaciones",
+    title: "Especialistas en Telecomunicaciones",
     text: "Nuestros especialistas aseguran la calidad y confiabilidad de los servicios que entregamos a través de redes, productos y servicios de banda ancha, integración de servicios de voz, datos y video, e internet de alta capacidad, por medios alámbricos e inalámbricos.",
   },
 ];
