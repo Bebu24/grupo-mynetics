@@ -1,5 +1,4 @@
-import { SignalWaves } from "@/components/signal-waves";
-import { intro, pillars, vision, mission, values } from "@/content/about";
+import { intro, pillars } from "@/content/about";
 
 export function About() {
   return (
@@ -22,29 +21,6 @@ export function About() {
                 <p className="mt-3 text-[17px] leading-relaxed text-ink-soft">{pillar.text}</p>
               </div>
             ))}
-          </div>
-        </div>
-        <div className="on-blue relative isolate mt-16 overflow-hidden rounded-[32px] bg-blue p-8 text-white md:mt-20 md:p-12 lg:p-16">
-          <SignalWaves className="pointer-events-none absolute -bottom-80 -right-64 -z-10 w-[50rem] max-w-none text-white/15" />
-          <div className="grid gap-10 md:grid-cols-3 md:gap-12">
-            <div>
-              <h3 className="font-display text-2xl font-semibold">Visión</h3>
-              <p className="mt-3 text-lg leading-relaxed text-white/85">{vision}</p>
-            </div>
-            <div>
-              <h3 className="font-display text-2xl font-semibold">Misión</h3>
-              <p className="mt-3 text-lg leading-relaxed text-white/85">{mission}</p>
-            </div>
-            <div>
-              <h3 className="font-display text-2xl font-semibold">Valores</h3>
-              <ul className="mt-4 flex flex-wrap gap-2">
-                {values.map((value) => (
-                  <li key={value} className="rounded-full bg-white/12 px-4 py-2 text-[15px] font-medium">
-                    {value}
-                  </li>
-                ))}
-              </ul>
-            </div>
           </div>
         </div>
       </div>

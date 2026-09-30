@@ -20,7 +20,7 @@ export function Hero() {
             Instalación y Mantenimiento de Torres de Telecomunicaciones y Sitios Celulares
           </h1>
           <p className="rise mt-7 max-w-[46ch] text-lg leading-relaxed text-ink-soft md:text-xl" style={delay(0.15)}>
-            Telecomunicaciones, electromecánica y obra civil con cobertura geográfica nacional.
+            Fibra óptica, telecomunicaciones, electromecánica y obra civil con cobertura geográfica nacional.
           </p>
           <div className="rise mt-10 flex flex-wrap gap-3" style={delay(0.25)}>
             <a

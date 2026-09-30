@@ -11,10 +11,3 @@ export const pillars = [
     text: "Nuestros especialistas aseguran la calidad y confiabilidad de los servicios que entregamos a través de redes, productos y servicios de banda ancha, integración de servicios de voz, datos y video, e internet de alta capacidad, por medios alámbricos e inalámbricos.",
   },
 ];
-
-export const vision =
-  "Crear la mejor empresa de servicios y soluciones en telecomunicaciones y posicionarnos como líderes en el mercado.";
-
-export const mission = "Dar un servicio que garantice satisfacción total al cliente.";
-
-export const values = ["Respeto", "Compromiso", "Productividad", "Responsabilidad", "Trabajo en equipo", "Ética"];

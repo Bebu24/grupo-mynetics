@@ -25,6 +25,9 @@ export function SiteHeader() {
           <Image src="/logo/logo.svg" alt={site.name} width={450} height={121} loading="eager" className="h-11 w-auto md:h-16" />
         </a>
         <nav aria-label="Principal" className="flex items-center gap-1 text-[15px] font-medium text-ink md:gap-2 md:text-base">
+          <a href="#fibra-optica" className={`hidden md:block ${link}`}>
+            Fibra Óptica
+          </a>
           <a href="#servicios" className={link}>
             Servicios
           </a>

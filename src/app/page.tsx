@@ -9,11 +9,8 @@ import { Contact } from "@/components/contact";
 import { SiteFooter } from "@/components/site-footer";
 import { services } from "@/content/services";
 
+const fiber = services.find((service) => service.variant === "fiber");
 const standard = services.filter((service) => service.variant !== "fiber");
-
-function toneOf(slug: string) {
-  return standard.findIndex((service) => service.slug === slug) % 2 === 0 ? "white" : "mist";
-}
 
 export default function Home() {
   return (
@@ -23,13 +20,10 @@ export default function Home() {
         <Hero />
         <StatsBand />
         <ServicesOverview />
-        {services.map((service) =>
-          service.variant === "fiber" ? (
-            <FiberSection key={service.slug} service={service} />
-          ) : (
-            <ServiceSection key={service.slug} service={service} tone={toneOf(service.slug)} />
-          ),
-        )}
+        {fiber && <FiberSection service={fiber} />}
+        {standard.map((service, i) => (
+          <ServiceSection key={service.slug} service={service} tone={i % 2 === 0 ? "white" : "mist"} />
+        ))}
         <About />
         <Contact />
       </main>

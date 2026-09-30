@@ -8,7 +8,7 @@ export function FiberSection({ service }: { service: Service }) {
     <section id={service.slug} aria-labelledby={titleId} className="on-dark bg-navy text-white">
       <div className="mx-auto grid max-w-[1760px] items-center gap-14 px-5 py-20 md:px-10 md:py-28 lg:grid-cols-12 lg:gap-16 lg:px-16">
         <div className="lg:col-span-5">
-          <h2 id={titleId} className="font-display text-[2rem] font-semibold leading-[1.08] tracking-[-0.03em] md:text-5xl">
+          <h2 id={titleId} className="font-display text-[2.5rem] font-semibold leading-[1.02] tracking-[-0.03em] md:text-6xl">
             {service.name}
           </h2>
           {service.intro && <p className="mt-5 text-lg leading-relaxed text-white/70">{service.intro}</p>}
