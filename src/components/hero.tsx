@@ -3,6 +3,7 @@ import type { CSSProperties } from "react";
 import seccionMonopolo from "@/assets/fotos/seccion-monopolo.webp";
 import monopoloAntenas from "@/assets/fotos/monopolo-antenas.webp";
 import { SignalWaves } from "@/components/signal-waves";
+import { LeadButton } from "@/components/lead-button";
 
 const delay = (seconds: number) => ({ "--delay": `${seconds}s` }) as CSSProperties;
 
@@ -23,12 +24,7 @@ export function Hero() {
             Fibra óptica, telecomunicaciones, electromecánica y obra civil con cobertura geográfica nacional.
           </p>
           <div className="rise mt-10 flex flex-wrap gap-3" style={delay(0.25)}>
-            <a
-              href="#contacto"
-              className="rounded-xl bg-blue px-6 py-4 text-[17px] font-semibold text-white shadow-lift transition-colors hover:bg-blue-deep"
-            >
-              Solicitar Asesoría
-            </a>
+            <LeadButton className="rounded-xl bg-blue px-6 py-4 text-[17px] font-semibold text-white shadow-lift transition-colors hover:bg-blue-deep">Solicitar Asesoría</LeadButton>
             <a
               href="#servicios"
               className="rounded-xl border border-line bg-white px-6 py-4 text-[17px] font-semibold text-ink transition-colors hover:border-blue hover:text-blue"

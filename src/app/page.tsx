@@ -7,6 +7,8 @@ import { ServiceSection } from "@/components/service-section";
 import { FiberSection } from "@/components/fiber-section";
 import { Contact } from "@/components/contact";
 import { SiteFooter } from "@/components/site-footer";
+import { LeadDrawer } from "@/components/lead-drawer";
+import { leadStyles } from "@/components/lead-theme";
 import { services } from "@/content/services";
 
 const fiber = services.find((service) => service.variant === "fiber");
@@ -28,6 +30,7 @@ export default function Home() {
         <Contact />
       </main>
       <SiteFooter />
+      <LeadDrawer styles={leadStyles} />
     </>
   );
 }

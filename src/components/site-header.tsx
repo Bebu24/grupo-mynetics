@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useSyncExternalStore } from "react";
 import { site } from "@/content/site";
+import { LeadButton } from "@/components/lead-button";
 
 function subscribe(onChange: () => void) {
   window.addEventListener("scroll", onChange, { passive: true });
@@ -37,12 +38,7 @@ export function SiteHeader() {
           <a href="#contacto" className={link}>
             Contacto
           </a>
-          <a
-            href="#contacto"
-            className="ml-2 hidden rounded-xl bg-blue px-5 py-3 font-semibold text-white transition-colors hover:bg-blue-deep lg:inline-block"
-          >
-            Solicitar Asesoría
-          </a>
+          <LeadButton className="ml-2 hidden rounded-xl bg-blue px-5 py-3 font-semibold text-white transition-colors hover:bg-blue-deep lg:inline-block">Solicitar Asesoría</LeadButton>
         </nav>
       </div>
     </header>
