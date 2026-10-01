@@ -12,8 +12,6 @@ import amperimetroGancho from "@/assets/fotos/amperimetro-gancho.webp";
 import medicionCable from "@/assets/fotos/medicion-cable.webp";
 import medicionAzotea from "@/assets/fotos/medicion-azotea.webp";
 import gruaMonopolo from "@/assets/fotos/grua-monopolo.webp";
-import seccionMonopolo from "@/assets/fotos/seccion-monopolo.webp";
-import monopoloAntenas from "@/assets/fotos/monopolo-antenas.webp";
 import izajeMonopolo from "@/assets/fotos/izaje-monopolo.webp";
 import tecnicoMonopolo from "@/assets/fotos/tecnico-monopolo.webp";
 import bridaMonopolo from "@/assets/fotos/brida-monopolo.webp";
@@ -112,8 +110,6 @@ const data: Omit<Service, "slug">[] = [
     groups: [],
     photos: [
       { src: gruaMonopolo, alt: "Grúa en la parte alta de un monopolo con antenas" },
-      { src: seccionMonopolo, alt: "Grúa izando una sección de monopolo" },
-      { src: monopoloAntenas, alt: "Monopolo con antenas instaladas" },
       { src: izajeMonopolo, alt: "Izaje de sección de monopolo en sitio" },
       { src: tecnicoMonopolo, alt: "Técnico con arnés en sección de monopolo" },
       { src: bridaMonopolo, alt: "Brida de unión en monopolo" },
