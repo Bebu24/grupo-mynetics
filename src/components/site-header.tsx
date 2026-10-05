@@ -32,9 +32,6 @@ export function SiteHeader() {
           <a href="#servicios" className={link}>
             Servicios
           </a>
-          <a href="#nosotros" className={`hidden sm:block ${link}`}>
-            Nosotros
-          </a>
           <a href="#contacto" className={link}>
             Contacto
           </a>

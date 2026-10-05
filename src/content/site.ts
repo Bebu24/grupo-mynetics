@@ -2,13 +2,13 @@ export const site = {
   name: "Grupo MyNetics",
   legalName: "Grupo MyNetics, S.A. de C.V.",
   tagline: "Construcción & Telecomunicaciones",
-  // Placeholder: reemplazar por el correo real antes de publicar.
-  email: "correo@ejemplo.com",
+  // Pendiente: domicilio del responsable para el aviso de privacidad (obligatorio).
+  domicilio: "[DOMICILIO PENDIENTE]",
+  privacyEmail: "ventas@mynetics.mx",
   description:
     "Instalación y mantenimiento de torres de telecomunicaciones y sitios celulares, electromecánica y obra civil, con cobertura geográfica nacional.",
 } as const;
 
-export const mailto = `mailto:${site.email}`;
 
 export const stats = [
   { value: 20, prefix: "+", label: "años de experiencia en servicios en sitio" },

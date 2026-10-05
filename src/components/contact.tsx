@@ -1,6 +1,7 @@
+import Link from "next/link";
 import { ContactForm } from "@/components/contact-form";
 import { SignalWaves } from "@/components/signal-waves";
-import { site, mailto } from "@/content/site";
+import { site } from "@/content/site";
 
 const formStyles = {
   label: "text-[15px] font-medium text-white/85",
@@ -25,16 +26,16 @@ export function Contact() {
               <p className="mt-6 max-w-[40ch] text-lg leading-relaxed text-white/80 md:text-xl">
                 Escríbenos para solicitar información sobre cualquiera de nuestros servicios.
               </p>
-              <p className="mt-10 text-[15px] text-white/70">También puedes escribir a</p>
-              <a
-                href={mailto}
-                className="mt-2 inline-block break-all font-display text-2xl font-semibold underline decoration-white/35 decoration-2 underline-offset-8 transition-colors hover:decoration-white md:text-3xl"
-              >
-                {site.email}
-              </a>
             </div>
             <div className="lg:col-span-7">
-              <ContactForm styles={formStyles} email={site.email} />
+              <ContactForm styles={formStyles} />
+              <p className="mt-6 text-[14px] leading-relaxed text-white/80">
+                {site.legalName} usa tus datos solo para responder tu solicitud. Consulta el{" "}
+                <Link href="/aviso-de-privacidad" target="_blank" rel="noopener" className="font-semibold text-white underline underline-offset-2">
+                  Aviso de Privacidad
+                </Link>
+                .
+              </p>
             </div>
           </div>
         </div>
