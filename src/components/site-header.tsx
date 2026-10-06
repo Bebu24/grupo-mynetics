@@ -10,7 +10,7 @@ function subscribe(onChange: () => void) {
   return () => window.removeEventListener("scroll", onChange);
 }
 
-const link = "rounded-lg px-3 py-2 transition-colors hover:bg-mist hover:text-blue";
+const link = "whitespace-nowrap rounded-lg px-3 py-2 transition-colors hover:bg-mist hover:text-blue";
 
 export function SiteHeader() {
   const scrolled = useSyncExternalStore(
@@ -32,10 +32,7 @@ export function SiteHeader() {
           <a href="#servicios" className={link}>
             Servicios
           </a>
-          <a href="#contacto" className={link}>
-            Contacto
-          </a>
-          <LeadButton className="ml-2 hidden rounded-xl bg-blue px-5 py-3 font-semibold text-white transition-colors hover:bg-blue-deep lg:inline-block">Solicitar Asesoría</LeadButton>
+          <LeadButton className="ml-2 hidden whitespace-nowrap rounded-xl bg-blue px-5 py-3 font-semibold text-white transition-colors hover:bg-blue-deep lg:inline-block">Solicitar Asesoría</LeadButton>
         </nav>
       </div>
     </header>

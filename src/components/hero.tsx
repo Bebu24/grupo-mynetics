@@ -15,13 +15,13 @@ export function Hero() {
         <div className="lg:col-span-7">
           <h1
             id="inicio-titulo"
-            className="rise font-display text-[1.85rem] font-semibold leading-[1.08] tracking-[-0.03em] sm:text-[3rem] lg:text-[3.6rem]"
+            className="rise font-display text-[1.6rem] font-semibold leading-[1.1] tracking-[-0.03em] sm:text-[2.5rem] lg:text-[clamp(2.25rem,3.25vw,2.9rem)]"
             style={delay(0.05)}
           >
-            Instalación y Mantenimiento de Torres de Telecomunicaciones y Sitios Celulares
+            Instalación y Mantenimiento de Torres de Telecomunicaciones, Sitios Celulares y Fibra Óptica
           </h1>
           <p className="rise mt-7 max-w-[46ch] text-lg leading-relaxed text-ink-soft md:text-xl" style={delay(0.15)}>
-            Fibra óptica, telecomunicaciones, electromecánica y obra civil con cobertura geográfica nacional.
+            Electromecánica y obra civil con cobertura geográfica nacional.
           </p>
           <div className="rise mt-10 flex flex-wrap gap-3" style={delay(0.25)}>
             <LeadButton className="rounded-xl bg-blue px-6 py-4 text-[17px] font-semibold text-white shadow-lift transition-colors hover:bg-blue-deep">Solicitar Asesoría</LeadButton>
