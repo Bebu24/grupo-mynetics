@@ -15,10 +15,10 @@ export function Hero() {
         <div className="lg:col-span-7">
           <h1
             id="inicio-titulo"
-            className="rise font-display text-[1.6rem] font-semibold leading-[1.1] tracking-[-0.03em] sm:text-[2.5rem] lg:text-[clamp(2.25rem,3.25vw,2.9rem)]"
+            className="rise text-balance font-display text-[1.6rem] font-semibold leading-[1.1] tracking-[-0.03em] sm:text-[2.5rem] lg:text-[clamp(2.25rem,3.25vw,2.9rem)]"
             style={delay(0.05)}
           >
-            Instalación y Mantenimiento de Torres de Telecomunicaciones, Sitios Celulares y Fibra Óptica
+            Instalación y Mantenimiento de Torres, Sitios Celulares y Fibra{"\u00a0"}Óptica
           </h1>
           <p className="rise mt-7 max-w-[46ch] text-lg leading-relaxed text-ink-soft md:text-xl" style={delay(0.15)}>
             Electromecánica y obra civil con cobertura geográfica nacional.

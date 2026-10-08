@@ -5,14 +5,9 @@ export function ServicesOverview() {
   return (
     <section id="servicios" aria-labelledby="servicios-titulo" className="bg-mist">
       <div className="mx-auto max-w-[1760px] px-5 py-20 md:px-10 md:py-28 lg:px-16">
-        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
-          <h2 id="servicios-titulo" className="font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">
-            Servicios
-          </h2>
-          <p className="max-w-[52ch] text-lg leading-relaxed text-ink-soft">
-            Estamos seguros de que podremos apoyarlos en los proyectos o contratos de infraestructura de sus sitios celulares.
-          </p>
-        </div>
+        <h2 id="servicios-titulo" className="font-display text-4xl font-semibold tracking-[-0.03em] md:text-6xl">
+          Servicios
+        </h2>
         <ul className="mt-12 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {categories.map((category) => (
             <li key={category.id}>
@@ -29,10 +24,12 @@ export function ServicesOverview() {
                     className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                   />
                 </div>
-                <div className="flex flex-1 flex-col p-6">
-                  <h3 className="font-display text-xl font-semibold tracking-[-0.01em]">{category.name}</h3>
+                <div className="flex flex-1 flex-col p-6 xl:px-5">
+                  <h3 className="font-display text-xl font-semibold tracking-[-0.01em] md:whitespace-nowrap xl:text-[clamp(1rem,1.25vw,1.25rem)]">
+                    {category.name}
+                  </h3>
                   <span className="mt-auto pt-5 text-[15px] font-semibold text-blue underline decoration-blue/30 underline-offset-4 transition-colors group-hover:decoration-blue">
-                    Ver Servicio
+                    Descripción
                   </span>
                 </div>
               </a>

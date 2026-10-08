@@ -10,9 +10,10 @@ export const site = {
 } as const;
 
 
-export const stats = [
-  { value: 20, prefix: "+", label: "años de experiencia en servicios en sitio" },
-  { value: 15, prefix: "+", label: "años en instalaciones electromecánicas" },
-  { value: 120, prefix: "+", label: "subestaciones instaladas" },
-  { value: 150, prefix: "+", label: "proyectos de ingeniería realizados" },
+// Each label is shown on exactly two lines.
+export const stats: { value: number; prefix: string; label: [string, string] }[] = [
+  { value: 20, prefix: "+", label: ["Años de experiencia", "en servicios en sitio"] },
+  { value: 15, prefix: "+", label: ["Años en instalaciones", "electromecánicas"] },
+  { value: 120, prefix: "+", label: ["Subestaciones", "instaladas"] },
+  { value: 150, prefix: "+", label: ["Proyectos de ingeniería", "realizados"] },
 ];

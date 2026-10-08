@@ -17,6 +17,7 @@ export function PhotoCarousel({ photos, label, className = "" }: { photos: Photo
   const trackRef = useRef<HTMLDivElement>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [edges, setEdges] = useState<Edges>({ start: true, end: false });
+  const [scrollable, setScrollable] = useState(photos.length > 4);
   const [index, setIndex] = useState(0);
   const lenis = useLenis();
   const current = photos[index];
@@ -24,7 +25,10 @@ export function PhotoCarousel({ photos, label, className = "" }: { photos: Photo
   useEffect(() => {
     const el = trackRef.current;
     if (!el) return;
-    const observer = new ResizeObserver(() => setEdges(readEdges(el)));
+    const observer = new ResizeObserver(() => {
+      setEdges(readEdges(el));
+      setScrollable(el.scrollWidth > el.clientWidth + 8);
+    });
     observer.observe(el);
     return () => observer.disconnect();
   }, []);
@@ -48,9 +52,7 @@ export function PhotoCarousel({ photos, label, className = "" }: { photos: Photo
 
   return (
     <div className={className}>
-      <div className="mb-5 flex items-center justify-between gap-4">
-        <p className="text-[15px] text-ink-soft">{photos.length} fotos</p>
-        <div className="flex gap-2">
+      <div className={`mb-5 justify-end gap-2 ${scrollable ? "flex" : "hidden"}`}>
           {[-1, 1].map((direction) => (
             <button
               key={direction}
@@ -65,7 +67,6 @@ export function PhotoCarousel({ photos, label, className = "" }: { photos: Photo
               </svg>
             </button>
           ))}
-        </div>
       </div>
       <div
         ref={trackRef}
@@ -79,7 +80,9 @@ export function PhotoCarousel({ photos, label, className = "" }: { photos: Photo
             type="button"
             onClick={() => open(i)}
             aria-label={`Ampliar foto: ${photo.alt}`}
-            className="group relative aspect-[4/3] w-[80%] shrink-0 snap-start overflow-hidden rounded-[24px] bg-line sm:w-[46%] lg:w-[31%] xl:w-[24%]"
+            className={`group relative aspect-[4/3] w-[80%] shrink-0 snap-start overflow-hidden rounded-[24px] bg-line sm:w-[46%] ${
+              photos.length <= 4 ? "lg:w-[calc((100%-3rem)/4)]" : "lg:w-[31%] xl:w-[24%]"
+            }`}
           >
             <Image
               src={photo.src}
