@@ -24,7 +24,7 @@ export function PrivacyNotice({ company, related, classes }: PrivacyNoticeProps)
         ← Volver al inicio
       </Link>
       <h1 className={`mt-8 ${classes.title}`}>Aviso de Privacidad</h1>
-      <p className={`mt-3 ${classes.meta}`}>Última actualización: 6 de octubre de 2026</p>
+      <p className={`mt-3 ${classes.meta}`}>Última actualización: 12 de octubre de 2026</p>
 
       <h2 className={h2}>Responsable</h2>
       <p className={p}>
@@ -47,7 +47,8 @@ export function PrivacyNotice({ company, related, classes }: PrivacyNoticeProps)
       <h2 className={h2}>Con Quién Compartimos tus Datos</h2>
       <p className={p}>
         Las solicitudes se registran en un sistema que compartimos con {related.join(" y ")}, empresas relacionadas, únicamente para
-        atenderlas. No vendemos tus datos ni los compartimos con otros terceros.
+        atenderlas. No vendemos tus datos ni los compartimos con otros terceros, salvo que una autoridad competente lo requiera
+        conforme a la ley.
       </p>
 
       <h2 className={h2}>Proveedores</h2>
